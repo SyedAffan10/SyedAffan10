@@ -88,8 +88,8 @@ I also enjoy public speaking, community building, and collaborating on open-sour
       <img height="180em" src="https://github-readme-stats-bay-xi-14.vercel.app/api?username=SyedAffan10&theme=tokyonight&count_private=true&show_icons=true&locale=en" />
   </a>
   <br />
-  <a href="https://github.com/syedaffan10">
-    <img alt="Streak" src="https://streak-stats.demolab.com/?user=SyedAffan10&theme=tokyonight" />
+  <a href="https://github.com/SyedAffan10">
+    <img alt="Streak" src="https://github-streak-stats-ruby.vercel.app/?user=SyedAffan10&theme=tokyonight" />
   </a>
 </div>
 
