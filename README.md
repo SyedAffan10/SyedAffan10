@@ -89,7 +89,7 @@ I also enjoy public speaking, community building, and collaborating on open-sour
   </a>
   <br />
   <a href="https://github.com/SyedAffan10">
-    <img alt="Streak" src="https://github-streak-stats-ruby.vercel.app/?user=SyedAffan10&theme=tokyonight" />
+    <img alt="Streak" src="https://streak-stats.demolab.com?user=SyedAffan10&theme=tokyonight" />
   </a>
 </div>
 
