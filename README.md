@@ -73,7 +73,7 @@ I also enjoy public speaking, community building, and collaborating on open-sour
 ### Certifications
 
 - **Microsoft Certified — Azure AI Fundamentals** · [View](https://www.credly.com/badges/05957212-ec85-4e7c-8389-3eb24d94eef6/public_url)
-- **Google Cloud — Generative AI Leader** · [View](https://www.credly.com/badges/d000b96e-4717-433d-8547-49905bb55095/public_url)
+- **Google Cloud — Generative AI Leader** · [View](https://www.credly.com/badges/fd3c8417-a1ee-42f3-94d2-daf87b57688d/public_url)
 - **Google Cloud — MLOps for Generative AI** · [View](https://www.cloudskillsboost.google/public_profiles/cb728b45-a296-4eac-b76b-16eb40f25361/badges/18852892)
 - [Machine Learning with Python](https://www.credly.com/badges/60605069-c503-47e0-8635-3aa5826c1088/public_url) · [Deep Learning with TensorFlow](https://www.credly.com/badges/a4923e63-6d73-4dc1-a840-7d2d12a6d60c/public_url) · [Deep Learning Essentials (Keras)](https://www.credly.com/badges/ee99b5d8-c642-4f96-a367-4d5aa4a93045/public_url)
 - [Computer Vision & Image Processing](https://www.credly.com/badges/9661e044-e443-49ac-87a6-a3ce33114386/public_url) · [Chatbot Building Essentials](https://www.credly.com/badges/1b4a1f3e-bf65-4d4d-91f3-99e668239cd1/public_url)
