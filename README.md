@@ -54,7 +54,7 @@ I also enjoy public speaking, community building, and collaborating on open-sour
 → Cancer segmentation pipeline (92% Dice Score); MLflow CI/CD cut deploys from 6 weeks to 7 days
 
 **AI Engineer** — Digital Landscape, Pakistan *(Nov 2021 – Feb 2023)*<br>
-→ Fine-tuned YOLOv5 object detection; fraud detection with IBM Granite LLMs<br>
+→ Fine-tuned YOLOv5 object detection; fraud detection with transformer-based classification<br>
 → Real-time ASL gesture recognition system (98% accuracy)
 
 ---
